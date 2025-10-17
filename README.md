@@ -10,8 +10,8 @@
 - lab7/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 7 source and README
 - lab8/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 8 source and README
 - lab9/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 9 source and README
-- lab10/             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 10 source and README
-- lab11/             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 11 source and README
+- lab10/             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 10 source and README
+- lab11/             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 11 source and README
 
 ## Build
 - Run `make all` from each lab folder. Ensure you have avr-gcc and avrdude installed.
