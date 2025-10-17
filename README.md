@@ -1,9 +1,9 @@
 # COE185 Labs — Andrey Fritz L. Solijon
 
 ## Structure
-- lab1_morse/        — Lab 1 source and README
-- lab2_multitasking/ — Lab 2 source and README
-- lab3/              — Lab 3 source and README
+- lab1_morse/        — Lab 1 source and README [DONE]
+- lab2_multitasking/ — Lab 2 source and README [DONE]
+- lab3_interrupts/   — Lab 3 source and README [DONE]
 - lab4/              — Lab 4 source and README
 - lab5/              — Lab 5 source and README
 - lab6/              — Lab 6 source and README
