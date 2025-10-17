@@ -1,17 +1,17 @@
 # COE185 Labs — Andrey Fritz L. Solijon
 
 ## Structure
-- lab1_morse/        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 1 source and README &nbsp;&nbsp;&nbsp;&nbsp; **[DONE]**
-- lab2_multitasking/ &nbsp;&nbsp;&nbsp; — Lab 2 source and README &nbsp;&nbsp;&nbsp;&nbsp; **[DONE]**
-- lab3_interrupts/   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 3 source and README &nbsp;&nbsp;&nbsp;&nbsp; **[DONE]**
+- lab1_morse/        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 1 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
+- lab2_multitasking/ &nbsp;&nbsp;&nbsp; — Lab 2 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
+- lab3_interrupts/   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 3 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
 - lab4/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 4 source and README
 - lab5/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 5 source and README
 - lab6/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 6 source and README
 - lab7/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 7 source and README
 - lab8/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 8 source and README
 - lab9/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 9 source and README
-- lab10/             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 10 source and README
-- lab11/             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 11 source and README
+- lab10/             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 10 source and README
+- lab11/             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 11 source and README
 
 ## Build
 - Run `make all` from each lab folder. Ensure you have avr-gcc and avrdude installed.
