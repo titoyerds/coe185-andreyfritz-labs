@@ -4,8 +4,8 @@
 - lab1_morse/        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 1 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
 - lab2_multitasking/ &nbsp;&nbsp;&nbsp; — Lab 2 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
 - lab3_interrupts/   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 3 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
-- lab4_motor/        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 4 source and README **[DONE]**
-- lab5_sensing/      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 5 source and README **[DONE]**
+- lab4_motor/        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 4 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
+- lab5_sensing/      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 5 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
 - lab6/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 6 source and README
 - lab7/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 7 source and README
 - lab8/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 8 source and README
