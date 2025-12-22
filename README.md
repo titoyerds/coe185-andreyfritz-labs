@@ -21,4 +21,4 @@
 - Open Serial Monitor at 9600 baud.
 
 ## Notes
-- Every lab activity's source codes (.c, .h ot Makefile) and answers to lab activity questions are all archived in a .zip file.
+- Every lab activity's source codes (.c, .h or Makefile) and answers to lab activity questions are all archived in a .zip file.
