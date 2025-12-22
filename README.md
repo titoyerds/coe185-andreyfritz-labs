@@ -6,12 +6,12 @@
 - lab3_interrupts/   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 3 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
 - lab4_motor/        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 4 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
 - lab5_sensing/      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 5 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
-- lab6/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 6 source and README
-- lab7/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 7 source and README
-- lab8/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 8 source and README
-- lab9/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 9 source and README
-- lab10/             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 10 source and README
-- lab11/             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 11 source and README
+- lab6/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 6 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
+- lab7/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 7 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
+- lab8/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 8 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
+- lab9/              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 9 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
+- lab10/             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 10 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
+- lab11/             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — Lab 11 source and README &nbsp;&nbsp;&nbsp; **[DONE]**
 
 ## Build
 - Run `make all` from each lab folder. Ensure you have avr-gcc and avrdude installed.
